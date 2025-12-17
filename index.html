@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card UI Design</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Boxicons CSS -->
+    <link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet" />
+  </head>
+  <body>
+
+    <button id="theme-toggle" class="button" style="position: fixed; top: 20px; right: 20px;">🌙</button>
+
+
+    <div class="profile-card">
+      <div class="image">
+        <img src="/images/profile-pic.png" alt="" class="profile-img" />
+      </div>
+      <div class="text-data">
+        <span class="name">HAYCH</span>
+        <span class="job">Frontend Developer</span>
+      </div>
+      <div class="media-buttons">
+
+        <a href="#" style="background: #ff0000;" class="link">
+          <i class="bx bxl-youtube"></i>
+        </a>
+
+        <a href="#" style="background: #e1306c;"  class="link">
+          <i class="bx bxl-instagram"></i>
+        </a>
+
+        <a href="#" style="background: #000;" class="link">
+          <i class="bx bxl-tiktok"></i>
+        </a>
+      </div>
+
+      <div class="buttons">
+        <button class="button">Subscribe</button>
+        <a href="https://your-link.com" class="button">Message</a>
+      </div>
+
+      <div class="analytics">
+        <div class="data">
+            <i class='bx bx-heart' style='color:#000000'></i> 
+            <span class="number">30k</span>
+        </div>
+
+        <div class="data">
+            <i class='bx bx-message-rounded' style='color:#000000'></i> 
+            <span class="number">15k</span>
+        </div>
+
+        <div class="data">
+            <i class='bx bx-share' style='color:#000000'></i> 
+            <span class="number">20k</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+const toggleBtn = document.getElementById('theme-toggle');
+toggleBtn.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+  
+  // Change emoji
+  if(document.body.classList.contains('dark-mode')) {
+    toggleBtn.textContent = '☀️';
+  } else {
+    toggleBtn.textContent = '🌙';
+  }
+});
+</script>
+
+  </body>
+</html>
